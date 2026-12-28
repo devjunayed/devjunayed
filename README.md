@@ -38,9 +38,9 @@
 ## 👀 Current overview
 - 🌱 I’m currently working with **React, Node, Express, Mongodb**
 
-- 👨‍💻 All of my projects are available at [https://devjunayed.xyz](https://devjunayed.xyz)
+- 👨‍💻 All of my projects are available at [https://devjunayed.com](https://devjunayed.com)
 
-- 📫 How to reach me **devjunayed@gmail.com**
+- 📫 How to reach me **mdjunayed601@gmail.com**
 
 <!-- connect with me -->
 
